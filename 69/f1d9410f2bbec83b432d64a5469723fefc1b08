@@ -1,0 +1,21 @@
+README.md
+  s_2caf2242ec5141::t_1bcea03505dca1 1-44
+.gitignore
+  s_2caf2242ec5141::t_1bcea03505dca1 45-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "69f1d9410f2bbec83b432d64a5469723fefc1b08",
+  "prompts": {},
+  "sessions": {
+    "s_2caf2242ec5141": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "efb440c1-31fa-43b1-8cbb-6bd797b49269",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "konstjar <konstjar@gmail.com>"
+    }
+  }
+}
