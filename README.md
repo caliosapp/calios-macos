@@ -4,8 +4,7 @@
 any meeting, records it without joining as a bot, transcribes it live on-device, and
 turns it into clean, editable notes — then deletes the audio by default.
 
-> **Status: pre-release, in active development.** Not yet usable end-to-end; the v1
-> build is in progress. See the planning docs below.
+> **Status: pre-release, in active development.** Not yet usable end-to-end.
 
 ## Why
 
@@ -24,13 +23,6 @@ source so that claim is verifiable rather than promised.
 - **Native & small.** Swift / SwiftUI, macOS 26+. No Electron, no bundled runtimes.
 - **Pluggable.** Transcription, notes, and export are swappable protocols — a
   contribution surface for the community.
-
-## Documentation
-
-- [Product Requirements (PRD)](docs/Calios-PRD.md)
-- [Architecture](docs/Calios-Architecture.md)
-- [Implementation Plan](docs/Calios-Implementation-Plan.md)
-- [Issue Backlog](docs/Calios-Issues-Backlog.md) — local issue tracker under [`.scratch/v1/`](.scratch/v1/)
 
 ## Consent & legal
 
