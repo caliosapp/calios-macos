@@ -1,0 +1,109 @@
+.scratch/v1/README.md
+  ai_agent 1-21
+.scratch/v1/issues/16-M1.1-speechanalyzer-transcriber.md
+  ai_agent 1-15
+.scratch/v1/issues/01-S1-repo-workspace-app-target.md
+  ai_agent 1-16
+.scratch/v1/issues/19-M1.4-trackwriter-fork.md
+  ai_agent 1-14
+.scratch/v1/issues/33-M3a.2-human-notes-editor.md
+  ai_agent 1-14
+docs/Calios-PRD.md
+  ai_agent 1-898
+.scratch/v1/issues/25-M2.2-far-end-confirmation.md
+  ai_agent 1-14
+.scratch/v1/issues/29-M2.6-recording-indicator.md
+  ai_agent 1-13
+.scratch/v1/issues/23-M1.8-map-reduce-long-meetings.md
+  ai_agent 1-14
+.scratch/v1/issues/32-M3a.1-nspanel-floating-host.md
+  ai_agent 1-15
+.scratch/v1/issues/28-M2.5-menubarextra.md
+  ai_agent 1-14
+docs/agents/domain.md
+  ai_agent 1-38
+.scratch/v1/issues/12-M0.6-realtime-safety-soak.md
+  ai_agent 1-14
+docs/agents/issue-tracker.md
+  ai_agent 1-27
+.scratch/v1/issues/18-M1.3-transcript-window-start-stop.md
+  ai_agent 1-14
+.scratch/v1/issues/06-S6-privacy-invariant-guard-stub.md
+  ai_agent 1-15
+.scratch/v1/issues/07-M0.1-system-tap-source.md
+  ai_agent 1-16
+.scratch/v1/issues/34-M3a.3-enrichment-wiring.md
+  ai_agent 1-14
+.scratch/v1/issues/04-S4-signing-notarization-scaffold.md
+  ai_agent 1-15
+docs/agents/triage-labels.md
+  ai_agent 1-17
+CLAUDE.md
+  ai_agent 1-24
+docs/Calios-Implementation-Plan.md
+  ai_agent 1-290
+.scratch/v1/issues/35-CK-external-alpha-commit-kill.md
+  ai_agent 1-15
+.scratch/v1/issues/24-M2.1-per-process-input-monitoring.md
+  ai_agent 1-14
+.scratch/v1/issues/09-M0.3-session-clock-timestamping.md
+  ai_agent 1-14
+.scratch/v1/issues/08-M0.2-mic-source.md
+  ai_agent 1-14
+.scratch/v1/issues/20-M1.5-foundationmodels-notes-singlepass.md
+  ai_agent 1-15
+.scratch/v1/issues/26-M2.3-suppression-list-confidence.md
+  ai_agent 1-15
+README.md
+  s_2caf2242ec5141::t_c4714c82ce86c4 1-44
+.scratch/v1/issues/31-M3b.1-two-sided-chat-component.md
+  ai_agent 1-15
+.scratch/v1/issues/27-M2.4-meeting-detector-startpolicy.md
+  ai_agent 1-14
+.scratch/v1/issues/30-M2.7-begin-daily-dogfooding.md
+  ai_agent 1-14
+.scratch/v1/issues/17-M1.2-live-transcription-merge.md
+  ai_agent 1-15
+.scratch/v1/issues/15-NQ.3-blind-pairwise-preference-gate.md
+  ai_agent 1-15
+docs/Calios-Issues-Backlog.md
+  ai_agent 1-364
+.gitignore
+  s_2caf2242ec5141::t_c4714c82ce86c4 45-60
+.scratch/v1/issues/11-M0.5-sck-fallback.md
+  ai_agent 1-15
+.scratch/v1/issues/05-S5-ci-lint.md
+  ai_agent 1-15
+docs/Calios-Architecture.md
+  ai_agent 1-794
+.scratch/v1/issues/13-NQ.1-transcript-corpus.md
+  ai_agent 1-15
+.scratch/v1/issues/21-M1.6-filesystem-persistence.md
+  ai_agent 1-14
+.scratch/v1/issues/03-S3-core-types-protocols.md
+  ai_agent 1-15
+.scratch/v1/issues/14-NQ.2-notes-spike-harness.md
+  ai_agent 1-15
+.scratch/v1/issues/22-M1.7-integration-validation.md
+  ai_agent 1-15
+.scratch/v1/issues/02-S2-spm-package-skeleton.md
+  ai_agent 1-15
+.scratch/v1/issues/10-M0.4-permission-probe-gate.md
+  ai_agent 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "97af054d48e11ced914df7b9f73a9a46b595ad90",
+  "prompts": {},
+  "sessions": {
+    "s_2caf2242ec5141": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "efb440c1-31fa-43b1-8cbb-6bd797b49269",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "konstjar <konstjar@gmail.com>"
+    }
+  }
+}
